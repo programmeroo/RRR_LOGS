@@ -1,0 +1,364 @@
+apr,archive,dp_factor,id,lender,listing_type,loan_amount,loan_type,mi_factor,points_credits,priced_on,rate,zipcode
+6.500000,1,0.200000,752,Provident,house,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:15:03 GMT",6.500000,90620
+7.092000,1,0.050000,753,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:15:20 GMT",6.750000,90620
+8.250000,1,0.200000,754,Loan Factory Direct - Kind Lending,house,1209750,high balance-20,0E-8,42,"Sun, 29 Jun 2025 23:15:36 GMT",8.250000,90620
+7.349000,1,0.050000,755,Provident,house,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:15:52 GMT",7.000000,90620
+8.934000,1,0.035000,756,TPO GO,house,1209750,fha,0.00062492,-628,"Sun, 29 Jun 2025 23:16:10 GMT",7.875000,90620
+6.451000,1,0.000000,757,"Paramount Residential Mortgage Group, Inc.",house,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:16:26 GMT",6.250000,90620
+7.250000,1,0.200000,758,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:16:41 GMT",7.250000,90620
+6.500000,1,0.200000,759,Provident,condo,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:16:59 GMT",6.500000,90620
+7.092000,1,0.050000,760,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:17:15 GMT",6.750000,90620
+8.250000,1,0.200000,761,Loan Factory Direct - Kind Lending,condo,1209750,high balance-20,0E-8,42,"Sun, 29 Jun 2025 23:17:32 GMT",8.250000,90620
+7.349000,1,0.050000,762,Provident,condo,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:17:48 GMT",7.000000,90620
+8.934000,1,0.035000,763,TPO GO,condo,1209750,fha,0.00062492,-628,"Sun, 29 Jun 2025 23:18:04 GMT",7.875000,90620
+6.451000,1,0.000000,764,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:18:20 GMT",6.250000,90620
+7.250000,1,0.200000,765,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:18:35 GMT",7.250000,90620
+6.500000,1,0.200000,766,Provident,house,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:18:53 GMT",6.500000,91901
+7.092000,1,0.050000,767,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:19:11 GMT",6.750000,91901
+8.250000,1,0.200000,768,Kind Lending,house,1077550,high balance-20,0E-8,37,"Sun, 29 Jun 2025 23:19:28 GMT",8.250000,91901
+7.349000,1,0.050000,769,Provident,house,1077550,high balance-5,0.00038513,0,"Sun, 29 Jun 2025 23:19:47 GMT",7.000000,91901
+8.934000,1,0.035000,770,TPO GO,house,1077550,fha,0.00062456,-559,"Sun, 29 Jun 2025 23:20:04 GMT",7.875000,91901
+6.451000,1,0.000000,771,"Paramount Residential Mortgage Group, Inc.",house,1077550,va,0E-8,-143,"Sun, 29 Jun 2025 23:20:21 GMT",6.250000,91901
+7.250000,1,0.200000,772,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:20:37 GMT",7.250000,91901
+6.500000,1,0.200000,773,Provident,condo,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:20:54 GMT",6.500000,91901
+7.092000,1,0.050000,774,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:21:11 GMT",6.750000,91901
+8.250000,1,0.200000,775,Kind Lending,condo,1077550,high balance-20,0E-8,37,"Sun, 29 Jun 2025 23:21:27 GMT",8.250000,91901
+7.349000,1,0.050000,776,Provident,condo,1077550,high balance-5,0.00038513,0,"Sun, 29 Jun 2025 23:21:43 GMT",7.000000,91901
+8.934000,1,0.035000,777,TPO GO,condo,1077550,fha,0.00062456,-559,"Sun, 29 Jun 2025 23:21:58 GMT",7.875000,91901
+6.451000,1,0.000000,778,"Paramount Residential Mortgage Group, Inc.",condo,1077550,va,0E-8,-143,"Sun, 29 Jun 2025 23:22:14 GMT",6.250000,91901
+7.250000,1,0.200000,779,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:22:29 GMT",7.250000,91901
+6.500000,1,0.200000,780,Provident,house,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:22:46 GMT",6.500000,91708
+7.092000,1,0.050000,781,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:23:03 GMT",6.750000,91708
+6.500000,1,0.200000,782,Provident,house,806500,high balance-20,0E-8,0,"Sun, 29 Jun 2025 23:23:19 GMT",6.500000,91708
+7.092000,1,0.050000,783,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,high balance-5,0.00038562,0,"Sun, 29 Jun 2025 23:23:35 GMT",6.750000,91708
+6.982000,1,0.035000,784,New Wave Lending Group,house,672750,fha,0.00045782,0,"Sun, 29 Jun 2025 23:23:51 GMT",6.125000,91708
+6.071000,1,0.000000,785,TPO GO,house,806500,va,0E-8,-148,"Sun, 29 Jun 2025 23:24:07 GMT",5.875000,91708
+7.250000,1,0.200000,786,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:24:23 GMT",7.250000,91708
+6.500000,1,0.200000,787,Provident,condo,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:24:40 GMT",6.500000,91708
+7.092000,1,0.050000,788,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:24:57 GMT",6.750000,91708
+6.500000,1,0.200000,789,Provident,condo,806500,high balance-20,0E-8,0,"Sun, 29 Jun 2025 23:25:12 GMT",6.500000,91708
+7.092000,1,0.050000,790,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,high balance-5,0.00038562,0,"Sun, 29 Jun 2025 23:25:28 GMT",6.750000,91708
+6.982000,1,0.035000,791,New Wave Lending Group,condo,672750,fha,0.00045782,0,"Sun, 29 Jun 2025 23:25:44 GMT",6.125000,91708
+6.071000,1,0.000000,792,TPO GO,condo,806500,va,0E-8,-148,"Sun, 29 Jun 2025 23:26:00 GMT",5.875000,91708
+7.250000,1,0.200000,793,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:26:16 GMT",7.250000,91708
+6.500000,1,0.200000,794,Provident,house,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:26:33 GMT",6.500000,90001
+7.092000,1,0.050000,795,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:26:50 GMT",6.750000,90001
+8.250000,1,0.200000,796,Loan Factory Direct - Kind Lending,house,1209750,high balance-20,0E-8,42,"Sun, 29 Jun 2025 23:27:05 GMT",8.250000,90001
+7.349000,1,0.050000,797,Provident,house,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:27:21 GMT",7.000000,90001
+8.934000,1,0.035000,798,TPO GO,house,1209750,fha,0.00062492,-628,"Sun, 29 Jun 2025 23:27:37 GMT",7.875000,90001
+6.451000,1,0.000000,799,"Paramount Residential Mortgage Group, Inc.",house,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:27:52 GMT",6.250000,90001
+7.250000,1,0.200000,800,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:28:09 GMT",7.250000,90001
+6.500000,1,0.200000,801,Provident,condo,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:28:27 GMT",6.500000,90001
+7.092000,1,0.050000,802,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:28:43 GMT",6.750000,90001
+8.250000,1,0.200000,803,Loan Factory Direct - Kind Lending,condo,1209750,high balance-20,0E-8,42,"Sun, 29 Jun 2025 23:28:59 GMT",8.250000,90001
+7.349000,1,0.050000,804,Provident,condo,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:29:16 GMT",7.000000,90001
+8.934000,1,0.035000,805,TPO GO,condo,1209750,fha,0.00062492,-628,"Sun, 29 Jun 2025 23:29:31 GMT",7.875000,90001
+6.451000,1,0.000000,806,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:29:47 GMT",6.250000,90001
+7.250000,1,0.200000,807,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:30:02 GMT",7.250000,90001
+6.500000,1,0.200000,808,Provident,house,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:30:21 GMT",6.500000,91319
+7.092000,1,0.050000,809,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:30:37 GMT",6.750000,91319
+8.250000,1,0.200000,810,Kind Lending,house,1017750,high balance-20,0E-8,35,"Sun, 29 Jun 2025 23:30:53 GMT",8.250000,91319
+7.349000,1,0.050000,811,Provident,house,1017750,high balance-5,0.00038516,0,"Sun, 29 Jun 2025 23:31:10 GMT",7.000000,91319
+8.934000,1,0.035000,812,TPO GO,house,1017750,fha,0.00062491,-528,"Sun, 29 Jun 2025 23:31:26 GMT",7.875000,91319
+6.451000,1,0.000000,813,"Paramount Residential Mortgage Group, Inc.",house,1017750,va,0E-8,-135,"Sun, 29 Jun 2025 23:31:42 GMT",6.250000,91319
+7.250000,1,0.200000,814,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:31:57 GMT",7.250000,91319
+6.500000,1,0.200000,815,Provident,condo,806500,conventional-20,0E-8,0,"Sun, 29 Jun 2025 23:32:15 GMT",6.500000,91319
+7.092000,1,0.050000,816,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Sun, 29 Jun 2025 23:32:31 GMT",6.750000,91319
+8.250000,1,0.200000,817,Kind Lending,condo,1017750,high balance-20,0E-8,35,"Sun, 29 Jun 2025 23:32:48 GMT",8.250000,91319
+7.349000,1,0.050000,818,Provident,condo,1017750,high balance-5,0.00038516,0,"Sun, 29 Jun 2025 23:33:04 GMT",7.000000,91319
+8.934000,1,0.035000,819,TPO GO,condo,1017750,fha,0.00062491,-528,"Sun, 29 Jun 2025 23:33:20 GMT",7.875000,91319
+6.451000,1,0.000000,820,"Paramount Residential Mortgage Group, Inc.",condo,1017750,va,0E-8,-135,"Sun, 29 Jun 2025 23:33:35 GMT",6.250000,91319
+7.250000,1,0.200000,821,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:33:51 GMT",7.250000,91319
+6.877000,1,0.200000,822,Windsor Mortgage Solutions,house,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:34:08 GMT",6.875000,96701
+7.092000,1,0.050000,823,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:34:24 GMT",6.750000,96701
+6.877000,1,0.200000,824,Windsor Mortgage Solutions,house,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:34:40 GMT",6.875000,96701
+7.092000,1,0.050000,825,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:34:56 GMT",6.750000,96701
+7.107000,1,0.035000,826,Orion Lending Government,house,779700,fha,0.00062460,-40,"Sun, 29 Jun 2025 23:35:12 GMT",6.000000,96701
+6.451000,1,0.000000,827,"Paramount Residential Mortgage Group, Inc.",house,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:35:28 GMT",6.250000,96701
+7.250000,1,0.200000,828,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:35:43 GMT",7.250000,96701
+6.877000,1,0.200000,829,Windsor Mortgage Solutions,condo,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:36:00 GMT",6.875000,96701
+7.092000,1,0.050000,830,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:36:15 GMT",6.750000,96701
+6.877000,1,0.200000,831,Windsor Mortgage Solutions,condo,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:36:30 GMT",6.875000,96701
+7.092000,1,0.050000,832,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:36:46 GMT",6.750000,96701
+7.107000,1,0.035000,833,Orion Lending Government,condo,779700,fha,0.00062460,-40,"Sun, 29 Jun 2025 23:37:02 GMT",6.000000,96701
+6.451000,1,0.000000,834,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:37:17 GMT",6.250000,96701
+7.250000,1,0.200000,835,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:37:32 GMT",7.250000,96701
+6.877000,1,0.200000,836,Windsor Mortgage Solutions,house,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:37:49 GMT",6.875000,96703
+7.092000,1,0.050000,837,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:38:05 GMT",6.750000,96703
+6.877000,1,0.200000,838,Windsor Mortgage Solutions,house,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:38:22 GMT",6.875000,96703
+7.092000,1,0.050000,839,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:38:39 GMT",6.750000,96703
+7.229000,1,0.035000,840,New Wave Lending Group,house,1099400,fha,0.00062489,0,"Sun, 29 Jun 2025 23:38:55 GMT",6.125000,96703
+6.451000,1,0.000000,841,"Paramount Residential Mortgage Group, Inc.",house,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:39:10 GMT",6.250000,96703
+7.250000,1,0.200000,842,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:39:27 GMT",7.250000,96703
+6.877000,1,0.200000,843,Windsor Mortgage Solutions,condo,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:39:44 GMT",6.875000,96703
+7.092000,1,0.050000,844,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:40:00 GMT",6.750000,96703
+6.877000,1,0.200000,845,Windsor Mortgage Solutions,condo,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:40:16 GMT",6.875000,96703
+7.092000,1,0.050000,846,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:40:32 GMT",6.750000,96703
+7.229000,1,0.035000,847,New Wave Lending Group,condo,1099400,fha,0.00062489,0,"Sun, 29 Jun 2025 23:40:48 GMT",6.125000,96703
+6.451000,1,0.000000,848,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:41:05 GMT",6.250000,96703
+7.250000,1,0.200000,849,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:41:20 GMT",7.250000,96703
+6.877000,1,0.200000,850,Windsor Mortgage Solutions,house,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:41:37 GMT",6.875000,96708
+7.092000,1,0.050000,851,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:41:53 GMT",6.750000,96708
+6.877000,1,0.200000,852,Windsor Mortgage Solutions,house,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:42:08 GMT",6.875000,96708
+7.092000,1,0.050000,853,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:42:24 GMT",6.750000,96708
+7.229000,1,0.035000,854,New Wave Lending Group,house,1099400,fha,0.00062489,0,"Sun, 29 Jun 2025 23:42:40 GMT",6.125000,96708
+6.451000,1,0.000000,855,"Paramount Residential Mortgage Group, Inc.",house,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:42:57 GMT",6.250000,96708
+7.250000,1,0.200000,856,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:43:12 GMT",7.250000,96708
+6.877000,1,0.200000,857,Windsor Mortgage Solutions,condo,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:43:29 GMT",6.875000,96708
+7.092000,1,0.050000,858,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:43:46 GMT",6.750000,96708
+6.877000,1,0.200000,859,Windsor Mortgage Solutions,condo,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:44:02 GMT",6.875000,96708
+7.092000,1,0.050000,860,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:44:19 GMT",6.750000,96708
+7.229000,1,0.035000,861,New Wave Lending Group,condo,1099400,fha,0.00062489,0,"Sun, 29 Jun 2025 23:44:35 GMT",6.125000,96708
+6.451000,1,0.000000,862,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:44:51 GMT",6.250000,96708
+7.250000,1,0.200000,863,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:45:07 GMT",7.250000,96708
+6.877000,1,0.200000,864,Windsor Mortgage Solutions,house,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:45:24 GMT",6.875000,96704
+7.092000,1,0.050000,865,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:45:41 GMT",6.750000,96704
+6.877000,1,0.200000,866,Windsor Mortgage Solutions,house,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:45:56 GMT",6.875000,96704
+7.092000,1,0.050000,867,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:46:12 GMT",6.750000,96704
+6.859000,1,0.035000,868,Orion Lending Government,house,571550,fha,0.00045840,-29,"Sun, 29 Jun 2025 23:46:28 GMT",6.000000,96704
+6.451000,1,0.000000,869,"Paramount Residential Mortgage Group, Inc.",house,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:46:44 GMT",6.250000,96704
+7.250000,1,0.200000,870,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",house,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:47:00 GMT",7.250000,96704
+6.877000,1,0.200000,871,Windsor Mortgage Solutions,condo,1209750,conventional-20,0E-8,271,"Sun, 29 Jun 2025 23:47:17 GMT",6.875000,96704
+7.092000,1,0.050000,872,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Sun, 29 Jun 2025 23:47:33 GMT",6.750000,96704
+6.877000,1,0.200000,873,Windsor Mortgage Solutions,condo,1209750,high balance-20,0E-8,271,"Sun, 29 Jun 2025 23:47:49 GMT",6.875000,96704
+7.092000,1,0.050000,874,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Sun, 29 Jun 2025 23:48:05 GMT",6.750000,96704
+6.859000,1,0.035000,875,Orion Lending Government,condo,571550,fha,0.00045840,-29,"Sun, 29 Jun 2025 23:48:20 GMT",6.000000,96704
+6.451000,1,0.000000,876,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-161,"Sun, 29 Jun 2025 23:48:36 GMT",6.250000,96704
+7.250000,1,0.200000,877,"National Mortgage Service, Inc. (NMSI) Jumbo Option 1",condo,2500000,jumbo,0E-8,0,"Sun, 29 Jun 2025 23:48:51 GMT",7.250000,96704
+6.875000,1,0.200000,878,Power TPO FNMA,house,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 21:48:48 GMT",6.875000,90620
+6.963000,1,0.050000,879,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 21:49:06 GMT",6.625000,90620
+7.499000,1,0.200000,880,Nations Direct Mortgage,house,1209750,high balance-20,0E-8,-97,"Wed, 02 Jul 2025 21:49:22 GMT",7.500000,90620
+7.605000,1,0.050000,881,Power TPO,house,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 21:49:39 GMT",7.250000,90620
+9.188000,1,0.035000,882,Everstream Mortgage Government,house,1209750,fha,0.00062492,271,"Wed, 02 Jul 2025 21:49:54 GMT",8.125000,90620
+6.070000,1,0.000000,883,AmWest Funding Corp,house,1209750,va,0E-8,-358,"Wed, 02 Jul 2025 21:50:10 GMT",5.875000,90620
+7.375000,1,0.200000,884,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 21:50:24 GMT",7.375000,90620
+6.875000,1,0.200000,885,Power TPO FNMA,condo,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 21:50:41 GMT",6.875000,90620
+6.963000,1,0.050000,886,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 21:50:58 GMT",6.625000,90620
+7.499000,1,0.200000,887,Nations Direct Mortgage,condo,1209750,high balance-20,0E-8,-97,"Wed, 02 Jul 2025 21:51:14 GMT",7.500000,90620
+7.605000,1,0.050000,888,Power TPO,condo,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 21:51:30 GMT",7.250000,90620
+9.188000,1,0.035000,889,Everstream Mortgage Government,condo,1209750,fha,0.00062492,271,"Wed, 02 Jul 2025 21:51:45 GMT",8.125000,90620
+6.070000,1,0.000000,890,AmWest Funding Corp,condo,1209750,va,0E-8,-358,"Wed, 02 Jul 2025 21:52:00 GMT",5.875000,90620
+7.375000,1,0.200000,891,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 21:52:15 GMT",7.375000,90620
+6.875000,1,0.200000,892,Power TPO FNMA,house,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 21:52:34 GMT",6.875000,91901
+6.963000,1,0.050000,893,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 21:52:50 GMT",6.625000,91901
+7.499000,1,0.200000,894,Nations Direct Mortgage,house,1077550,high balance-20,0E-8,-86,"Wed, 02 Jul 2025 21:53:06 GMT",7.500000,91901
+7.605000,1,0.050000,895,Power TPO,house,1077550,high balance-5,0.00038513,0,"Wed, 02 Jul 2025 21:53:23 GMT",7.250000,91901
+9.188000,1,0.035000,896,Everstream Mortgage Government,house,1077550,fha,0.00062456,241,"Wed, 02 Jul 2025 21:53:38 GMT",8.125000,91901
+6.070000,1,0.000000,897,AmWest Funding Corp,house,1077550,va,0E-8,-319,"Wed, 02 Jul 2025 21:53:54 GMT",5.875000,91901
+7.375000,1,0.200000,898,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 21:54:08 GMT",7.375000,91901
+6.875000,1,0.200000,899,Power TPO FNMA,condo,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 21:54:27 GMT",6.875000,91901
+6.963000,1,0.050000,900,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 21:54:42 GMT",6.625000,91901
+7.499000,1,0.200000,901,Nations Direct Mortgage,condo,1077550,high balance-20,0E-8,-86,"Wed, 02 Jul 2025 21:54:58 GMT",7.500000,91901
+7.605000,1,0.050000,902,Power TPO,condo,1077550,high balance-5,0.00038513,0,"Wed, 02 Jul 2025 21:55:15 GMT",7.250000,91901
+9.188000,1,0.035000,903,Everstream Mortgage Government,condo,1077550,fha,0.00062456,241,"Wed, 02 Jul 2025 21:55:30 GMT",8.125000,91901
+6.070000,1,0.000000,904,AmWest Funding Corp,condo,1077550,va,0E-8,-319,"Wed, 02 Jul 2025 21:55:45 GMT",5.875000,91901
+7.375000,1,0.200000,905,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 21:55:59 GMT",7.375000,91901
+6.875000,1,0.200000,906,Power TPO FNMA,house,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 21:56:16 GMT",6.875000,91708
+6.963000,1,0.050000,907,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 21:56:31 GMT",6.625000,91708
+6.875000,1,0.200000,908,Power TPO FNMA,house,806500,high balance-20,0E-8,-16,"Wed, 02 Jul 2025 21:56:47 GMT",6.875000,91708
+6.963000,1,0.050000,909,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,high balance-5,0.00038562,0,"Wed, 02 Jul 2025 21:57:03 GMT",6.625000,91708
+6.859000,1,0.035000,910,"National Mortgage Service, Inc. (NMSI)",house,672750,fha,0.00045782,0,"Wed, 02 Jul 2025 21:57:19 GMT",6.000000,91708
+6.327000,1,0.000000,911,Eleven Mortgage Onyx Gov,house,806500,va,0E-8,112,"Wed, 02 Jul 2025 21:57:35 GMT",6.125000,91708
+7.375000,1,0.200000,912,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 21:57:50 GMT",7.375000,91708
+6.875000,1,0.200000,913,Power TPO FNMA,condo,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 21:58:06 GMT",6.875000,91708
+6.963000,1,0.050000,914,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 21:58:22 GMT",6.625000,91708
+6.875000,1,0.200000,915,Power TPO FNMA,condo,806500,high balance-20,0E-8,-16,"Wed, 02 Jul 2025 21:58:38 GMT",6.875000,91708
+6.963000,1,0.050000,916,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,high balance-5,0.00038562,0,"Wed, 02 Jul 2025 21:58:54 GMT",6.625000,91708
+6.859000,1,0.035000,917,"National Mortgage Service, Inc. (NMSI)",condo,672750,fha,0.00045782,0,"Wed, 02 Jul 2025 21:59:09 GMT",6.000000,91708
+6.197000,1,0.000000,918,"Paramount Residential Mortgage Group, Inc.",condo,806500,va,0E-8,-189,"Wed, 02 Jul 2025 21:59:24 GMT",6.000000,91708
+7.375000,1,0.200000,919,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 21:59:38 GMT",7.375000,91708
+6.875000,1,0.200000,920,Power TPO FNMA,house,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 21:59:54 GMT",6.875000,90001
+6.963000,1,0.050000,921,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 22:00:10 GMT",6.625000,90001
+7.499000,1,0.200000,922,Nations Direct Mortgage,house,1209750,high balance-20,0E-8,-97,"Wed, 02 Jul 2025 22:00:25 GMT",7.500000,90001
+7.605000,1,0.050000,923,Power TPO,house,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:00:41 GMT",7.250000,90001
+9.188000,1,0.035000,924,Everstream Mortgage Government,house,1209750,fha,0.00062492,271,"Wed, 02 Jul 2025 22:00:55 GMT",8.125000,90001
+6.070000,1,0.000000,925,AmWest Funding Corp,house,1209750,va,0E-8,-358,"Wed, 02 Jul 2025 22:01:10 GMT",5.875000,90001
+7.375000,1,0.200000,926,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:01:24 GMT",7.375000,90001
+6.875000,1,0.200000,927,Power TPO FNMA,condo,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 22:01:41 GMT",6.875000,90001
+6.963000,1,0.050000,928,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 22:01:56 GMT",6.625000,90001
+7.499000,1,0.200000,929,Nations Direct Mortgage,condo,1209750,high balance-20,0E-8,-97,"Wed, 02 Jul 2025 22:02:12 GMT",7.500000,90001
+7.605000,1,0.050000,930,Power TPO,condo,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:02:27 GMT",7.250000,90001
+9.188000,1,0.035000,931,Everstream Mortgage Government,condo,1209750,fha,0.00062492,271,"Wed, 02 Jul 2025 22:02:41 GMT",8.125000,90001
+6.070000,1,0.000000,932,AmWest Funding Corp,condo,1209750,va,0E-8,-358,"Wed, 02 Jul 2025 22:02:56 GMT",5.875000,90001
+7.375000,1,0.200000,933,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:03:10 GMT",7.375000,90001
+6.875000,1,0.200000,934,Power TPO FNMA,house,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 22:03:27 GMT",6.875000,91319
+6.963000,1,0.050000,935,"National Mortgage Service, Inc. (NMSI) DU Prime",house,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 22:03:43 GMT",6.625000,91319
+7.499000,1,0.200000,936,Nations Direct Mortgage,house,1017750,high balance-20,0E-8,-81,"Wed, 02 Jul 2025 22:03:58 GMT",7.500000,91319
+7.605000,1,0.050000,937,Power TPO,house,1017750,high balance-5,0.00038516,0,"Wed, 02 Jul 2025 22:04:15 GMT",7.250000,91319
+9.188000,1,0.035000,938,Everstream Mortgage Government,house,1017750,fha,0.00062491,228,"Wed, 02 Jul 2025 22:04:29 GMT",8.125000,91319
+6.070000,1,0.000000,939,AmWest Funding Corp,house,1017750,va,0E-8,-302,"Wed, 02 Jul 2025 22:04:44 GMT",5.875000,91319
+7.375000,1,0.200000,940,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:05:00 GMT",7.375000,91319
+6.875000,1,0.200000,941,Power TPO FNMA,condo,806500,conventional-20,0E-8,-16,"Wed, 02 Jul 2025 22:05:17 GMT",6.875000,91319
+6.963000,1,0.050000,942,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,806500,conventional-5,0.00038562,0,"Wed, 02 Jul 2025 22:05:34 GMT",6.625000,91319
+7.499000,1,0.200000,943,Nations Direct Mortgage,condo,1017750,high balance-20,0E-8,-81,"Wed, 02 Jul 2025 22:05:50 GMT",7.500000,91319
+7.605000,1,0.050000,944,Power TPO,condo,1017750,high balance-5,0.00038516,0,"Wed, 02 Jul 2025 22:06:16 GMT",7.250000,91319
+9.188000,1,0.035000,945,Everstream Mortgage Government,condo,1017750,fha,0.00062491,228,"Wed, 02 Jul 2025 22:06:30 GMT",8.125000,91319
+6.070000,1,0.000000,946,AmWest Funding Corp,condo,1017750,va,0E-8,-302,"Wed, 02 Jul 2025 22:06:46 GMT",5.875000,91319
+7.375000,1,0.200000,947,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:07:01 GMT",7.375000,91319
+6.874000,1,0.200000,948,Forward Lending,house,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:07:18 GMT",6.875000,96701
+6.963000,1,0.050000,949,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:07:34 GMT",6.625000,96701
+6.874000,1,0.200000,950,Forward Lending,house,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:07:49 GMT",6.875000,96701
+6.963000,1,0.050000,951,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:08:05 GMT",6.625000,96701
+7.108000,1,0.035000,952,New Wave Lending Group,house,779700,fha,0.00062460,0,"Wed, 02 Jul 2025 22:08:20 GMT",6.000000,96701
+6.075000,1,0.000000,953,Click n' Close,house,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:08:34 GMT",5.875000,96701
+7.375000,1,0.200000,954,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:08:48 GMT",7.375000,96701
+6.874000,1,0.200000,955,Forward Lending,condo,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:09:04 GMT",6.875000,96701
+6.963000,1,0.050000,956,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:09:19 GMT",6.625000,96701
+6.874000,1,0.200000,957,Forward Lending,condo,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:09:35 GMT",6.875000,96701
+6.963000,1,0.050000,958,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:09:50 GMT",6.625000,96701
+7.108000,1,0.035000,959,New Wave Lending Group,condo,779700,fha,0.00062460,0,"Wed, 02 Jul 2025 22:10:05 GMT",6.000000,96701
+6.075000,1,0.000000,960,Click n' Close,condo,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:10:20 GMT",5.875000,96701
+7.375000,1,0.200000,961,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:10:35 GMT",7.375000,96701
+6.874000,1,0.200000,962,Forward Lending,house,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:10:51 GMT",6.875000,96703
+6.963000,1,0.050000,963,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:11:06 GMT",6.625000,96703
+6.874000,1,0.200000,964,Forward Lending,house,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:11:22 GMT",6.875000,96703
+6.963000,1,0.050000,965,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:11:37 GMT",6.625000,96703
+7.108000,1,0.035000,966,"National Mortgage Service, Inc. (NMSI)",house,1099400,fha,0.00062489,0,"Wed, 02 Jul 2025 22:11:52 GMT",6.000000,96703
+6.075000,1,0.000000,967,Click n' Close,house,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:12:07 GMT",5.875000,96703
+7.375000,1,0.200000,968,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:12:23 GMT",7.375000,96703
+6.874000,1,0.200000,969,Forward Lending,condo,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:12:39 GMT",6.875000,96703
+6.963000,1,0.050000,970,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:12:54 GMT",6.625000,96703
+6.874000,1,0.200000,971,Forward Lending,condo,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:13:10 GMT",6.875000,96703
+6.963000,1,0.050000,972,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:13:26 GMT",6.625000,96703
+7.108000,1,0.035000,973,"National Mortgage Service, Inc. (NMSI)",condo,1099400,fha,0.00062489,0,"Wed, 02 Jul 2025 22:13:40 GMT",6.000000,96703
+6.075000,1,0.000000,974,Click n' Close,condo,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:13:56 GMT",5.875000,96703
+7.375000,1,0.200000,975,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:14:10 GMT",7.375000,96703
+6.874000,1,0.200000,976,Forward Lending,house,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:14:27 GMT",6.875000,96708
+6.963000,1,0.050000,977,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:14:42 GMT",6.625000,96708
+6.874000,1,0.200000,978,Forward Lending,house,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:14:58 GMT",6.875000,96708
+6.963000,1,0.050000,979,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:15:13 GMT",6.625000,96708
+7.108000,1,0.035000,980,"National Mortgage Service, Inc. (NMSI)",house,1099400,fha,0.00062489,0,"Wed, 02 Jul 2025 22:15:28 GMT",6.000000,96708
+6.075000,1,0.000000,981,Click n' Close,house,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:15:42 GMT",5.875000,96708
+7.375000,1,0.200000,982,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:15:57 GMT",7.375000,96708
+6.874000,1,0.200000,983,Forward Lending,condo,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:16:14 GMT",6.875000,96708
+6.963000,1,0.050000,984,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:16:29 GMT",6.625000,96708
+6.874000,1,0.200000,985,Forward Lending,condo,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:16:44 GMT",6.875000,96708
+6.963000,1,0.050000,986,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:17:00 GMT",6.625000,96708
+7.108000,1,0.035000,987,"National Mortgage Service, Inc. (NMSI)",condo,1099400,fha,0.00062489,0,"Wed, 02 Jul 2025 22:17:15 GMT",6.000000,96708
+6.075000,1,0.000000,988,Click n' Close,condo,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:17:29 GMT",5.875000,96708
+7.375000,1,0.200000,989,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:17:43 GMT",7.375000,96708
+6.874000,1,0.200000,990,Forward Lending,house,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:18:02 GMT",6.875000,96704
+6.963000,1,0.050000,991,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:18:18 GMT",6.625000,96704
+6.874000,1,0.200000,992,Forward Lending,house,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:18:34 GMT",6.875000,96704
+6.963000,1,0.050000,993,"National Mortgage Service, Inc. (NMSI) DU Prime",house,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:18:50 GMT",6.625000,96704
+6.859000,1,0.035000,994,New Wave Lending Group,house,571550,fha,0.00045840,0,"Wed, 02 Jul 2025 22:19:05 GMT",6.000000,96704
+6.075000,1,0.000000,995,Click n' Close,house,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:19:19 GMT",5.875000,96704
+7.375000,1,0.200000,996,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:19:34 GMT",7.375000,96704
+6.874000,1,0.200000,997,Forward Lending,condo,1209750,conventional-20,0E-8,-85,"Wed, 02 Jul 2025 22:19:50 GMT",6.875000,96704
+6.963000,1,0.050000,998,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,conventional-5,0.00038520,0,"Wed, 02 Jul 2025 22:20:05 GMT",6.625000,96704
+6.874000,1,0.200000,999,Forward Lending,condo,1209750,high balance-20,0E-8,-85,"Wed, 02 Jul 2025 22:20:21 GMT",6.875000,96704
+6.963000,1,0.050000,1000,"National Mortgage Service, Inc. (NMSI) DU Prime",condo,1209750,high balance-5,0.00038520,0,"Wed, 02 Jul 2025 22:20:36 GMT",6.625000,96704
+6.859000,1,0.035000,1001,New Wave Lending Group,condo,571550,fha,0.00045840,0,"Wed, 02 Jul 2025 22:20:50 GMT",6.000000,96704
+6.075000,1,0.000000,1002,Click n' Close,condo,1209750,va,0E-8,285,"Wed, 02 Jul 2025 22:21:06 GMT",5.875000,96704
+7.375000,1,0.200000,1003,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Wed, 02 Jul 2025 22:21:21 GMT",7.375000,96704
+6.625000,1,0.200000,1004,Provident,house,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:22:49 GMT",6.625000,90620
+7.220000,1,0.050000,1005,Orion Lending FNMA,house,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:23:05 GMT",6.875000,90620
+7.499000,1,0.200000,1006,Nations Direct Mortgage,house,1209750,high balance-20,0E-8,-157,"Fri, 04 Jul 2025 00:23:21 GMT",7.500000,90620
+7.605000,1,0.050000,1007,Loan Factory Direct - PennyMac,house,1209750,high balance-5,0.00038520,-12,"Fri, 04 Jul 2025 00:23:35 GMT",7.250000,90620
+7.350000,1,0.035000,1008,New Wave Lending Group,house,1209750,fha,0.00062492,0,"Fri, 04 Jul 2025 00:23:50 GMT",6.250000,90620
+6.324000,1,0.000000,1009,"Paramount Residential Mortgage Group, Inc.",house,1209750,va,0E-8,-235,"Fri, 04 Jul 2025 00:24:05 GMT",6.125000,90620
+7.625000,1,0.200000,1010,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:24:19 GMT",7.625000,90620
+6.625000,1,0.200000,1011,Provident,condo,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:24:36 GMT",6.625000,90620
+7.220000,1,0.050000,1012,Orion Lending FNMA,condo,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:24:51 GMT",6.875000,90620
+7.499000,1,0.200000,1013,Nations Direct Mortgage,condo,1209750,high balance-20,0E-8,-157,"Fri, 04 Jul 2025 00:25:07 GMT",7.500000,90620
+7.605000,1,0.050000,1014,Loan Factory Direct - PennyMac,condo,1209750,high balance-5,0.00038520,-12,"Fri, 04 Jul 2025 00:25:22 GMT",7.250000,90620
+7.350000,1,0.035000,1015,New Wave Lending Group,condo,1209750,fha,0.00062492,0,"Fri, 04 Jul 2025 00:25:38 GMT",6.250000,90620
+6.324000,1,0.000000,1016,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-235,"Fri, 04 Jul 2025 00:25:53 GMT",6.125000,90620
+7.625000,1,0.200000,1017,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:26:07 GMT",7.625000,90620
+6.625000,1,0.200000,1018,Provident,house,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:26:24 GMT",6.625000,91901
+7.220000,1,0.050000,1019,Orion Lending FNMA,house,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:26:40 GMT",6.875000,91901
+7.499000,1,0.200000,1020,Nations Direct Mortgage,house,1077550,high balance-20,0E-8,-140,"Fri, 04 Jul 2025 00:26:55 GMT",7.500000,91901
+7.605000,1,0.050000,1021,Pennymac TPO,house,1077550,high balance-5,0.00038513,-11,"Fri, 04 Jul 2025 00:27:10 GMT",7.250000,91901
+7.350000,1,0.035000,1022,New Wave Lending Group,house,1077550,fha,0.00062456,0,"Fri, 04 Jul 2025 00:27:25 GMT",6.250000,91901
+6.324000,1,0.000000,1023,"Paramount Residential Mortgage Group, Inc.",house,1077550,va,0E-8,-209,"Fri, 04 Jul 2025 00:27:40 GMT",6.125000,91901
+7.625000,1,0.200000,1024,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:27:54 GMT",7.625000,91901
+6.625000,1,0.200000,1025,Provident,condo,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:28:10 GMT",6.625000,91901
+7.220000,1,0.050000,1026,Orion Lending FNMA,condo,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:28:26 GMT",6.875000,91901
+7.499000,1,0.200000,1027,Nations Direct Mortgage,condo,1077550,high balance-20,0E-8,-140,"Fri, 04 Jul 2025 00:28:41 GMT",7.500000,91901
+7.605000,1,0.050000,1028,Pennymac TPO,condo,1077550,high balance-5,0.00038513,-11,"Fri, 04 Jul 2025 00:28:57 GMT",7.250000,91901
+7.350000,1,0.035000,1029,New Wave Lending Group,condo,1077550,fha,0.00062456,0,"Fri, 04 Jul 2025 00:29:12 GMT",6.250000,91901
+6.324000,1,0.000000,1030,"Paramount Residential Mortgage Group, Inc.",condo,1077550,va,0E-8,-209,"Fri, 04 Jul 2025 00:29:27 GMT",6.125000,91901
+7.625000,1,0.200000,1031,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:29:41 GMT",7.625000,91901
+6.625000,1,0.200000,1032,Provident,house,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:29:57 GMT",6.625000,91708
+7.220000,1,0.050000,1033,Orion Lending FNMA,house,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:30:13 GMT",6.875000,91708
+6.625000,1,0.200000,1034,Provident,house,806500,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:30:28 GMT",6.625000,91708
+7.220000,1,0.050000,1035,Orion Lending FNMA,house,806500,high balance-5,0.00038562,-16,"Fri, 04 Jul 2025 00:30:44 GMT",6.875000,91708
+7.104000,1,0.035000,1036,New Wave Lending Group,house,672750,fha,0.00045782,0,"Fri, 04 Jul 2025 00:30:59 GMT",6.250000,91708
+6.074000,1,0.000000,1037,Everstream Mortgage Government,house,806500,va,0E-8,72,"Fri, 04 Jul 2025 00:31:14 GMT",5.875000,91708
+7.625000,1,0.200000,1038,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:31:29 GMT",7.625000,91708
+6.625000,1,0.200000,1039,Provident,condo,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:31:45 GMT",6.625000,91708
+7.220000,1,0.050000,1040,Orion Lending FNMA,condo,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:32:01 GMT",6.875000,91708
+6.625000,1,0.200000,1041,Provident,condo,806500,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:32:16 GMT",6.625000,91708
+7.220000,1,0.050000,1042,Orion Lending FNMA,condo,806500,high balance-5,0.00038562,-16,"Fri, 04 Jul 2025 00:32:32 GMT",6.875000,91708
+7.104000,1,0.035000,1043,New Wave Lending Group,condo,672750,fha,0.00045782,0,"Fri, 04 Jul 2025 00:32:47 GMT",6.250000,91708
+6.074000,1,0.000000,1044,Everstream Mortgage Government,condo,806500,va,0E-8,72,"Fri, 04 Jul 2025 00:33:01 GMT",5.875000,91708
+7.625000,1,0.200000,1045,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:33:16 GMT",7.625000,91708
+6.625000,1,0.200000,1046,Provident,house,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:33:36 GMT",6.625000,90001
+7.220000,1,0.050000,1047,Orion Lending FNMA,house,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:33:51 GMT",6.875000,90001
+7.499000,1,0.200000,1048,Nations Direct Mortgage,house,1209750,high balance-20,0E-8,-157,"Fri, 04 Jul 2025 00:34:07 GMT",7.500000,90001
+7.605000,1,0.050000,1049,Loan Factory Direct - PennyMac,house,1209750,high balance-5,0.00038520,-12,"Fri, 04 Jul 2025 00:34:21 GMT",7.250000,90001
+7.350000,1,0.035000,1050,New Wave Lending Group,house,1209750,fha,0.00062492,0,"Fri, 04 Jul 2025 00:34:36 GMT",6.250000,90001
+7.625000,1,0.200000,1051,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:35:04 GMT",7.625000,90001
+6.625000,1,0.200000,1052,Provident,condo,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:35:20 GMT",6.625000,90001
+7.220000,1,0.050000,1053,Orion Lending FNMA,condo,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:35:35 GMT",6.875000,90001
+7.499000,1,0.200000,1054,Nations Direct Mortgage,condo,1209750,high balance-20,0E-8,-157,"Fri, 04 Jul 2025 00:35:53 GMT",7.500000,90001
+7.605000,1,0.050000,1055,Loan Factory Direct - PennyMac,condo,1209750,high balance-5,0.00038520,-12,"Fri, 04 Jul 2025 00:36:09 GMT",7.250000,90001
+7.350000,1,0.035000,1056,New Wave Lending Group,condo,1209750,fha,0.00062492,0,"Fri, 04 Jul 2025 00:36:24 GMT",6.250000,90001
+6.324000,1,0.000000,1057,"Paramount Residential Mortgage Group, Inc.",condo,1209750,va,0E-8,-235,"Fri, 04 Jul 2025 00:36:39 GMT",6.125000,90001
+7.625000,1,0.200000,1058,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:36:54 GMT",7.625000,90001
+7.220000,1,0.050000,1059,Orion Lending FNMA,house,806500,conventional-5,0.00038562,-16,"Fri, 04 Jul 2025 00:37:22 GMT",6.875000,91319
+7.605000,1,0.050000,1060,Pennymac TPO,house,1017750,high balance-5,0.00038516,-10,"Fri, 04 Jul 2025 00:37:50 GMT",7.250000,91319
+7.350000,1,0.035000,1061,New Wave Lending Group,house,1017750,fha,0.00062491,0,"Fri, 04 Jul 2025 00:38:05 GMT",6.250000,91319
+6.324000,1,0.000000,1062,"Paramount Residential Mortgage Group, Inc.",house,1017750,va,0E-8,-198,"Fri, 04 Jul 2025 00:38:19 GMT",6.125000,91319
+7.625000,1,0.200000,1063,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:38:34 GMT",7.625000,91319
+6.625000,1,0.200000,1064,Provident,condo,806500,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:38:50 GMT",6.625000,91319
+7.499000,1,0.200000,1065,Nations Direct Mortgage,condo,1017750,high balance-20,0E-8,-132,"Fri, 04 Jul 2025 00:39:18 GMT",7.500000,91319
+7.605000,1,0.050000,1066,Pennymac TPO,condo,1017750,high balance-5,0.00038516,-10,"Fri, 04 Jul 2025 00:39:33 GMT",7.250000,91319
+7.350000,1,0.035000,1067,New Wave Lending Group,condo,1017750,fha,0.00062491,0,"Fri, 04 Jul 2025 00:39:47 GMT",6.250000,91319
+6.324000,1,0.000000,1068,"Paramount Residential Mortgage Group, Inc.",condo,1017750,va,0E-8,-198,"Fri, 04 Jul 2025 00:40:02 GMT",6.125000,91319
+7.625000,1,0.200000,1069,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:40:17 GMT",7.625000,91319
+6.875000,1,0.200000,1070,New Wave Lending Group,house,1209750,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:40:33 GMT",6.875000,96701
+7.220000,1,0.050000,1071,Orion Lending FNMA,house,1209750,conventional-5,0.00038520,-24,"Fri, 04 Jul 2025 00:40:49 GMT",6.875000,96701
+6.875000,1,0.200000,1072,New Wave Lending Group,house,1209750,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:41:04 GMT",6.875000,96701
+7.220000,1,0.050000,1073,Orion Lending FNMA,house,1209750,high balance-5,0.00038520,-24,"Fri, 04 Jul 2025 00:41:19 GMT",6.875000,96701
+7.106000,1,0.035000,1074,Forward Lending,house,779700,fha,0.00062460,-143,"Fri, 04 Jul 2025 00:41:34 GMT",6.000000,96701
+6.325000,1,0.000000,1075,Nations Direct Mortgage,house,1209750,va,0E-8,-161,"Fri, 04 Jul 2025 00:41:50 GMT",6.125000,96701
+7.625000,1,0.200000,1076,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:42:04 GMT",7.625000,96701
+6.875000,1,0.200000,1077,New Wave Lending Group,condo,1209750,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:42:20 GMT",6.875000,96701
+7.220000,1,0.050000,1078,Orion Lending FNMA,condo,1209750,conventional-5,0.00038520,-24,"Fri, 04 Jul 2025 00:42:35 GMT",6.875000,96701
+6.875000,1,0.200000,1079,New Wave Lending Group,condo,1209750,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:42:50 GMT",6.875000,96701
+7.220000,1,0.050000,1080,Orion Lending FNMA,condo,1209750,high balance-5,0.00038520,-24,"Fri, 04 Jul 2025 00:43:06 GMT",6.875000,96701
+7.106000,1,0.035000,1081,Forward Lending,condo,779700,fha,0.00062460,-143,"Fri, 04 Jul 2025 00:43:23 GMT",6.000000,96701
+6.325000,1,0.000000,1082,Nations Direct Mortgage,condo,1209750,va,0E-8,-161,"Fri, 04 Jul 2025 00:43:38 GMT",6.125000,96701
+6.875000,1,0.200000,1083,New Wave Lending Group,house,1209750,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:44:06 GMT",6.875000,96703
+7.220000,1,0.050000,1084,Orion Lending FNMA,house,1209750,conventional-5,0.00038520,-24,"Fri, 04 Jul 2025 00:44:22 GMT",6.875000,96703
+6.875000,1,0.200000,1085,New Wave Lending Group,house,1209750,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:44:37 GMT",6.875000,96703
+7.220000,1,0.050000,1086,Orion Lending FNMA,house,1209750,high balance-5,0.00038520,-24,"Fri, 04 Jul 2025 00:44:52 GMT",6.875000,96703
+7.350000,1,0.035000,1087,New Wave Lending Group,house,1099400,fha,0.00062489,0,"Fri, 04 Jul 2025 00:45:07 GMT",6.250000,96703
+7.625000,1,0.200000,1088,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:45:34 GMT",7.625000,96703
+7.220000,1,0.050000,1089,Orion Lending FNMA,condo,1209750,conventional-5,0.00038520,-24,"Fri, 04 Jul 2025 00:46:03 GMT",6.875000,96703
+6.875000,1,0.200000,1090,New Wave Lending Group,condo,1209750,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:46:18 GMT",6.875000,96703
+7.220000,1,0.050000,1091,Orion Lending FNMA,condo,1209750,high balance-5,0.00038520,-24,"Fri, 04 Jul 2025 00:46:33 GMT",6.875000,96703
+7.350000,1,0.035000,1092,New Wave Lending Group,condo,1099400,fha,0.00062489,0,"Fri, 04 Jul 2025 00:46:48 GMT",6.250000,96703
+6.875000,1,0.200000,1093,New Wave Lending Group,house,1209750,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:47:29 GMT",6.875000,96708
+7.220000,1,0.050000,1094,Orion Lending FNMA,house,1209750,conventional-5,0.00038520,-24,"Fri, 04 Jul 2025 00:47:44 GMT",6.875000,96708
+7.220000,1,0.050000,1095,Orion Lending FNMA,house,1209750,high balance-5,0.00038520,-24,"Fri, 04 Jul 2025 00:48:13 GMT",6.875000,96708
+7.350000,1,0.035000,1096,New Wave Lending Group,house,1099400,fha,0.00062489,0,"Fri, 04 Jul 2025 00:48:29 GMT",6.250000,96708
+6.325000,1,0.000000,1097,Nations Direct Mortgage,house,1209750,va,0E-8,-161,"Fri, 04 Jul 2025 00:48:44 GMT",6.125000,96708
+6.875000,1,0.200000,1098,New Wave Lending Group,condo,1209750,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:49:13 GMT",6.875000,96708
+6.875000,1,0.200000,1099,New Wave Lending Group,condo,1209750,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:49:40 GMT",6.875000,96708
+7.350000,1,0.035000,1100,New Wave Lending Group,condo,1099400,fha,0.00062489,0,"Fri, 04 Jul 2025 00:50:07 GMT",6.250000,96708
+6.325000,1,0.000000,1101,Nations Direct Mortgage,condo,1209750,va,0E-8,-161,"Fri, 04 Jul 2025 00:50:22 GMT",6.125000,96708
+6.875000,1,0.200000,1102,New Wave Lending Group,house,1209750,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:50:51 GMT",6.875000,96704
+7.220000,1,0.050000,1103,Orion Lending FNMA,house,1209750,conventional-5,0.00038520,-24,"Fri, 04 Jul 2025 00:51:06 GMT",6.875000,96704
+6.875000,1,0.200000,1104,New Wave Lending Group,house,1209750,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:51:21 GMT",6.875000,96704
+7.220000,1,0.050000,1105,Orion Lending FNMA,house,1209750,high balance-5,0.00038520,-24,"Fri, 04 Jul 2025 00:51:36 GMT",6.875000,96704
+6.857000,1,0.035000,1106,Forward Lending,house,571550,fha,0.00045840,-105,"Fri, 04 Jul 2025 00:51:52 GMT",6.000000,96704
+6.325000,1,0.000000,1107,Nations Direct Mortgage,house,1209750,va,0E-8,-161,"Fri, 04 Jul 2025 00:52:06 GMT",6.125000,96704
+7.625000,1,0.200000,1108,New Wave Lending Group JUMBO EXPRESS,house,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:52:21 GMT",7.625000,96704
+6.875000,1,0.200000,1109,New Wave Lending Group,condo,1209750,conventional-20,0E-8,0,"Fri, 04 Jul 2025 00:52:37 GMT",6.875000,96704
+7.220000,1,0.050000,1110,Orion Lending FNMA,condo,1209750,conventional-5,0.00038520,-24,"Fri, 04 Jul 2025 00:52:52 GMT",6.875000,96704
+6.875000,1,0.200000,1111,New Wave Lending Group,condo,1209750,high balance-20,0E-8,0,"Fri, 04 Jul 2025 00:53:07 GMT",6.875000,96704
+7.220000,1,0.050000,1112,Orion Lending FNMA,condo,1209750,high balance-5,0.00038520,-24,"Fri, 04 Jul 2025 00:53:22 GMT",6.875000,96704
+6.325000,1,0.000000,1113,Nations Direct Mortgage,condo,1209750,va,0E-8,-161,"Fri, 04 Jul 2025 00:53:50 GMT",6.125000,96704
+7.625000,1,0.200000,1114,New Wave Lending Group JUMBO EXPRESS,condo,2500000,jumbo,0E-8,0,"Fri, 04 Jul 2025 00:54:04 GMT",7.625000,96704

@@ -1,0 +1,8 @@
+2025-11-10 18:02:30 - Current task: do_start
+2025-11-10 18:02:30 - Current task: do_dscr_email
+2025-11-10 18:02:30 - do_dscr_email debug True batch_size 25
+2025-11-10 18:02:30 - ▶️ Starting batch #1
+2025-11-10 18:08:26 - Current task: do_start
+2025-11-10 18:08:26 - Current task: do_dscr_email
+2025-11-10 18:08:26 - do_dscr_email debug True batch_size 25
+2025-11-10 18:08:26 - ▶️ Starting batch #1

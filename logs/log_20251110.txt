@@ -1,0 +1,363 @@
+2025-11-10 11:44:05 - Current task: do_start
+2025-11-10 11:44:05 - Current task: do_dscr_email
+2025-11-10 11:44:05 - do_dscr_email - debug False
+2025-11-10 11:44:05 - ▶️ Starting batch #1
+2025-11-10 11:44:20 - ✅ Batch #1: 0 emails sent (total: 0)
+2025-11-10 11:44:20 - 🟢 All DSCR emails processed.
+2025-11-10 11:44:20 - 0 do_dscr_email: Emails Sent (debug=False)
+2025-11-10 11:44:20 - do_dscr_email returned: False
+2025-11-10 11:44:20 - do_start returned: True
+2025-11-10 16:50:12 - Current task: do_start
+2025-11-10 16:50:12 - Current task: do_dscr_email
+2025-11-10 16:50:12 - do_dscr_email debug False batch_size 25
+2025-11-10 16:50:12 - ▶️ Starting batch #1
+2025-11-10 16:50:32 - ✅ Batch #1: 36 emails processed: 25 sent: 36 batch_limit: 25
+2025-11-10 16:50:34 - ▶️ Starting batch #2
+2025-11-10 16:50:51 - ✅ Batch #2: 26 emails processed: 50 sent: 62 batch_limit: 25
+2025-11-10 16:50:53 - ▶️ Starting batch #3
+2025-11-10 16:51:11 - ✅ Batch #3: 31 emails processed: 75 sent: 93 batch_limit: 25
+2025-11-10 16:51:13 - ▶️ Starting batch #4
+2025-11-10 16:51:35 - ✅ Batch #4: 27 emails processed: 100 sent: 120 batch_limit: 25
+2025-11-10 16:51:37 - ▶️ Starting batch #5
+2025-11-10 16:52:00 - ✅ Batch #5: 28 emails processed: 125 sent: 148 batch_limit: 25
+2025-11-10 16:52:02 - ▶️ Starting batch #6
+2025-11-10 16:52:23 - ✅ Batch #6: 24 emails processed: 150 sent: 172 batch_limit: 25
+2025-11-10 16:52:25 - ▶️ Starting batch #7
+2025-11-10 16:52:47 - ✅ Batch #7: 24 emails processed: 175 sent: 196 batch_limit: 25
+2025-11-10 16:52:49 - ▶️ Starting batch #8
+2025-11-10 16:53:10 - ✅ Batch #8: 23 emails processed: 200 sent: 219 batch_limit: 25
+2025-11-10 16:53:12 - ▶️ Starting batch #9
+2025-11-10 16:53:33 - ✅ Batch #9: 23 emails processed: 225 sent: 242 batch_limit: 25
+2025-11-10 16:53:35 - ▶️ Starting batch #10
+2025-11-10 16:53:56 - ✅ Batch #10: 24 emails processed: 250 sent: 266 batch_limit: 25
+2025-11-10 16:53:58 - ▶️ Starting batch #11
+2025-11-10 16:54:19 - ✅ Batch #11: 25 emails processed: 275 sent: 291 batch_limit: 25
+2025-11-10 16:54:21 - ▶️ Starting batch #12
+2025-11-10 16:54:43 - ✅ Batch #12: 24 emails processed: 300 sent: 315 batch_limit: 25
+2025-11-10 16:54:45 - ▶️ Starting batch #13
+2025-11-10 16:55:05 - ✅ Batch #13: 22 emails processed: 325 sent: 337 batch_limit: 25
+2025-11-10 16:55:07 - ▶️ Starting batch #14
+2025-11-10 16:55:28 - ✅ Batch #14: 23 emails processed: 350 sent: 360 batch_limit: 25
+2025-11-10 16:55:30 - ▶️ Starting batch #15
+2025-11-10 16:55:51 - ✅ Batch #15: 23 emails processed: 375 sent: 383 batch_limit: 25
+2025-11-10 16:55:53 - ▶️ Starting batch #16
+2025-11-10 16:56:12 - ✅ Batch #16: 21 emails processed: 400 sent: 404 batch_limit: 25
+2025-11-10 16:56:14 - ▶️ Starting batch #17
+2025-11-10 16:56:30 - ✅ Batch #17: 19 emails processed: 425 sent: 423 batch_limit: 25
+2025-11-10 16:56:32 - ▶️ Starting batch #18
+2025-11-10 16:56:48 - ✅ Batch #18: 18 emails processed: 450 sent: 441 batch_limit: 25
+2025-11-10 16:56:50 - ▶️ Starting batch #19
+2025-11-10 16:57:06 - ✅ Batch #19: 25 emails processed: 475 sent: 466 batch_limit: 25
+2025-11-10 16:57:08 - ▶️ Starting batch #20
+2025-11-10 16:57:24 - ✅ Batch #20: 20 emails processed: 500 sent: 486 batch_limit: 25
+2025-11-10 16:57:26 - ▶️ Starting batch #21
+2025-11-10 16:57:42 - ✅ Batch #21: 19 emails processed: 525 sent: 505 batch_limit: 25
+2025-11-10 16:57:44 - ▶️ Starting batch #22
+2025-11-10 16:57:59 - ✅ Batch #22: 20 emails processed: 550 sent: 525 batch_limit: 25
+2025-11-10 16:58:01 - ▶️ Starting batch #23
+2025-11-10 16:58:17 - ✅ Batch #23: 19 emails processed: 575 sent: 544 batch_limit: 25
+2025-11-10 16:58:19 - ▶️ Starting batch #24
+2025-11-10 16:58:35 - ✅ Batch #24: 18 emails processed: 600 sent: 562 batch_limit: 25
+2025-11-10 16:58:37 - ▶️ Starting batch #25
+2025-11-10 16:58:52 - ✅ Batch #25: 17 emails processed: 625 sent: 579 batch_limit: 25
+2025-11-10 16:58:54 - ▶️ Starting batch #26
+2025-11-10 16:59:09 - ✅ Batch #26: 16 emails processed: 650 sent: 595 batch_limit: 25
+2025-11-10 16:59:11 - ▶️ Starting batch #27
+2025-11-10 16:59:28 - ✅ Batch #27: 20 emails processed: 675 sent: 615 batch_limit: 25
+2025-11-10 16:59:30 - ▶️ Starting batch #28
+2025-11-10 16:59:45 - ✅ Batch #28: 16 emails processed: 700 sent: 631 batch_limit: 25
+2025-11-10 16:59:47 - ▶️ Starting batch #29
+2025-11-10 17:00:02 - ✅ Batch #29: 16 emails processed: 725 sent: 647 batch_limit: 25
+2025-11-10 17:00:04 - ▶️ Starting batch #30
+2025-11-10 17:00:22 - ✅ Batch #30: 15 emails processed: 750 sent: 662 batch_limit: 25
+2025-11-10 17:00:24 - ▶️ Starting batch #31
+2025-11-10 17:00:43 - ✅ Batch #31: 17 emails processed: 775 sent: 679 batch_limit: 25
+2025-11-10 17:00:45 - ▶️ Starting batch #32
+2025-11-10 17:01:04 - ✅ Batch #32: 16 emails processed: 800 sent: 695 batch_limit: 25
+2025-11-10 17:01:06 - ▶️ Starting batch #33
+2025-11-10 17:01:22 - ✅ Batch #33: 16 emails processed: 825 sent: 711 batch_limit: 25
+2025-11-10 17:01:24 - ▶️ Starting batch #34
+2025-11-10 17:01:39 - ✅ Batch #34: 15 emails processed: 850 sent: 726 batch_limit: 25
+2025-11-10 17:01:41 - ▶️ Starting batch #35
+2025-11-10 17:01:56 - ✅ Batch #35: 16 emails processed: 875 sent: 742 batch_limit: 25
+2025-11-10 17:01:58 - ▶️ Starting batch #36
+2025-11-10 17:02:14 - ✅ Batch #36: 16 emails processed: 900 sent: 758 batch_limit: 25
+2025-11-10 17:02:16 - ▶️ Starting batch #37
+2025-11-10 17:02:31 - ✅ Batch #37: 15 emails processed: 925 sent: 773 batch_limit: 25
+2025-11-10 17:02:33 - ▶️ Starting batch #38
+2025-11-10 17:02:51 - ✅ Batch #38: 15 emails processed: 950 sent: 788 batch_limit: 25
+2025-11-10 17:02:53 - ▶️ Starting batch #39
+2025-11-10 17:03:10 - ✅ Batch #39: 15 emails processed: 975 sent: 803 batch_limit: 25
+2025-11-10 17:03:12 - ▶️ Starting batch #40
+2025-11-10 17:03:33 - ✅ Batch #40: 15 emails processed: 1000 sent: 818 batch_limit: 25
+2025-11-10 17:03:35 - ▶️ Starting batch #41
+2025-11-10 17:03:51 - ✅ Batch #41: 12 emails processed: 1025 sent: 830 batch_limit: 25
+2025-11-10 17:03:53 - ▶️ Starting batch #42
+2025-11-10 17:04:08 - ✅ Batch #42: 11 emails processed: 1050 sent: 841 batch_limit: 25
+2025-11-10 17:04:10 - ▶️ Starting batch #43
+2025-11-10 17:04:25 - ✅ Batch #43: 14 emails processed: 1075 sent: 855 batch_limit: 25
+2025-11-10 17:04:27 - ▶️ Starting batch #44
+2025-11-10 17:04:42 - ✅ Batch #44: 13 emails processed: 1100 sent: 868 batch_limit: 25
+2025-11-10 17:04:44 - ▶️ Starting batch #45
+2025-11-10 17:05:00 - ✅ Batch #45: 13 emails processed: 1125 sent: 881 batch_limit: 25
+2025-11-10 17:05:02 - ▶️ Starting batch #46
+2025-11-10 17:05:17 - ✅ Batch #46: 12 emails processed: 1150 sent: 893 batch_limit: 25
+2025-11-10 17:05:19 - ▶️ Starting batch #47
+2025-11-10 17:05:34 - ✅ Batch #47: 14 emails processed: 1175 sent: 907 batch_limit: 25
+2025-11-10 17:05:36 - ▶️ Starting batch #48
+2025-11-10 17:05:51 - ✅ Batch #48: 10 emails processed: 1200 sent: 917 batch_limit: 25
+2025-11-10 17:05:53 - ▶️ Starting batch #49
+2025-11-10 17:06:09 - ✅ Batch #49: 14 emails processed: 1225 sent: 931 batch_limit: 25
+2025-11-10 17:06:11 - ▶️ Starting batch #50
+2025-11-10 17:06:26 - ✅ Batch #50: 15 emails processed: 1250 sent: 946 batch_limit: 25
+2025-11-10 17:06:28 - ▶️ Starting batch #51
+2025-11-10 17:06:43 - ✅ Batch #51: 12 emails processed: 1275 sent: 958 batch_limit: 25
+2025-11-10 17:06:45 - ▶️ Starting batch #52
+2025-11-10 17:07:00 - ✅ Batch #52: 13 emails processed: 1300 sent: 971 batch_limit: 25
+2025-11-10 17:07:02 - ▶️ Starting batch #53
+2025-11-10 17:07:17 - ✅ Batch #53: 12 emails processed: 1325 sent: 983 batch_limit: 25
+2025-11-10 17:07:19 - ▶️ Starting batch #54
+2025-11-10 17:07:34 - ✅ Batch #54: 16 emails processed: 1350 sent: 999 batch_limit: 25
+2025-11-10 17:07:36 - ▶️ Starting batch #55
+2025-11-10 17:07:51 - ✅ Batch #55: 12 emails processed: 1375 sent: 1011 batch_limit: 25
+2025-11-10 17:07:53 - ▶️ Starting batch #56
+2025-11-10 17:08:08 - ✅ Batch #56: 11 emails processed: 1400 sent: 1022 batch_limit: 25
+2025-11-10 17:08:10 - ▶️ Starting batch #57
+2025-11-10 17:08:25 - ✅ Batch #57: 9 emails processed: 1425 sent: 1031 batch_limit: 25
+2025-11-10 17:08:27 - ▶️ Starting batch #58
+2025-11-10 17:08:42 - ✅ Batch #58: 11 emails processed: 1450 sent: 1042 batch_limit: 25
+2025-11-10 17:08:44 - ▶️ Starting batch #59
+2025-11-10 17:08:58 - ✅ Batch #59: 10 emails processed: 1475 sent: 1052 batch_limit: 25
+2025-11-10 17:09:00 - ▶️ Starting batch #60
+2025-11-10 17:09:14 - ✅ Batch #60: 9 emails processed: 1500 sent: 1061 batch_limit: 25
+2025-11-10 17:09:16 - ▶️ Starting batch #61
+2025-11-10 17:09:31 - ✅ Batch #61: 10 emails processed: 1525 sent: 1071 batch_limit: 25
+2025-11-10 17:09:33 - ▶️ Starting batch #62
+2025-11-10 17:09:49 - ✅ Batch #62: 12 emails processed: 1550 sent: 1083 batch_limit: 25
+2025-11-10 17:09:51 - ▶️ Starting batch #63
+2025-11-10 17:10:05 - ✅ Batch #63: 11 emails processed: 1575 sent: 1094 batch_limit: 25
+2025-11-10 17:10:07 - ▶️ Starting batch #64
+2025-11-10 17:10:22 - ✅ Batch #64: 10 emails processed: 1600 sent: 1104 batch_limit: 25
+2025-11-10 17:10:24 - ▶️ Starting batch #65
+2025-11-10 17:10:38 - ✅ Batch #65: 10 emails processed: 1625 sent: 1114 batch_limit: 25
+2025-11-10 17:10:40 - ▶️ Starting batch #66
+2025-11-10 17:10:54 - ✅ Batch #66: 7 emails processed: 1650 sent: 1121 batch_limit: 25
+2025-11-10 17:10:56 - ▶️ Starting batch #67
+2025-11-10 17:11:11 - ✅ Batch #67: 10 emails processed: 1675 sent: 1131 batch_limit: 25
+2025-11-10 17:11:13 - ▶️ Starting batch #68
+2025-11-10 17:11:28 - ✅ Batch #68: 8 emails processed: 1700 sent: 1139 batch_limit: 25
+2025-11-10 17:11:30 - ▶️ Starting batch #69
+2025-11-10 17:11:46 - ✅ Batch #69: 10 emails processed: 1725 sent: 1149 batch_limit: 25
+2025-11-10 17:11:48 - ▶️ Starting batch #70
+2025-11-10 17:12:02 - ✅ Batch #70: 6 emails processed: 1750 sent: 1155 batch_limit: 25
+2025-11-10 17:12:04 - ▶️ Starting batch #71
+2025-11-10 17:12:18 - ✅ Batch #71: 6 emails processed: 1775 sent: 1161 batch_limit: 25
+2025-11-10 17:12:20 - ▶️ Starting batch #72
+2025-11-10 17:12:35 - ✅ Batch #72: 8 emails processed: 1800 sent: 1169 batch_limit: 25
+2025-11-10 17:12:37 - ▶️ Starting batch #73
+2025-11-10 17:12:51 - ✅ Batch #73: 6 emails processed: 1825 sent: 1175 batch_limit: 25
+2025-11-10 17:12:53 - ▶️ Starting batch #74
+2025-11-10 17:13:09 - ✅ Batch #74: 7 emails processed: 1850 sent: 1182 batch_limit: 25
+2025-11-10 17:13:11 - ▶️ Starting batch #75
+2025-11-10 17:13:27 - ✅ Batch #75: 10 emails processed: 1875 sent: 1192 batch_limit: 25
+2025-11-10 17:13:29 - ▶️ Starting batch #76
+2025-11-10 17:13:45 - ✅ Batch #76: 8 emails processed: 1900 sent: 1200 batch_limit: 25
+2025-11-10 17:13:47 - ▶️ Starting batch #77
+2025-11-10 17:14:03 - ✅ Batch #77: 7 emails processed: 1925 sent: 1207 batch_limit: 25
+2025-11-10 17:14:05 - ▶️ Starting batch #78
+2025-11-10 17:14:21 - ✅ Batch #78: 6 emails processed: 1950 sent: 1213 batch_limit: 25
+2025-11-10 17:14:23 - ▶️ Starting batch #79
+2025-11-10 17:14:39 - ✅ Batch #79: 8 emails processed: 1975 sent: 1221 batch_limit: 25
+2025-11-10 17:14:41 - ▶️ Starting batch #80
+2025-11-10 17:14:56 - ✅ Batch #80: 8 emails processed: 2000 sent: 1229 batch_limit: 25
+2025-11-10 17:14:58 - ▶️ Starting batch #81
+2025-11-10 17:15:14 - ✅ Batch #81: 9 emails processed: 2025 sent: 1238 batch_limit: 25
+2025-11-10 17:15:16 - ▶️ Starting batch #82
+2025-11-10 17:15:32 - ✅ Batch #82: 7 emails processed: 2050 sent: 1245 batch_limit: 25
+2025-11-10 17:15:34 - ▶️ Starting batch #83
+2025-11-10 17:15:48 - ✅ Batch #83: 6 emails processed: 2075 sent: 1251 batch_limit: 25
+2025-11-10 17:15:50 - ▶️ Starting batch #84
+2025-11-10 17:16:04 - ✅ Batch #84: 6 emails processed: 2100 sent: 1257 batch_limit: 25
+2025-11-10 17:16:06 - ▶️ Starting batch #85
+2025-11-10 17:16:21 - ✅ Batch #85: 7 emails processed: 2125 sent: 1264 batch_limit: 25
+2025-11-10 17:16:23 - ▶️ Starting batch #86
+2025-11-10 17:16:37 - ✅ Batch #86: 8 emails processed: 2150 sent: 1272 batch_limit: 25
+2025-11-10 17:16:39 - ▶️ Starting batch #87
+2025-11-10 17:16:53 - ✅ Batch #87: 7 emails processed: 2175 sent: 1279 batch_limit: 25
+2025-11-10 17:16:55 - ▶️ Starting batch #88
+2025-11-10 17:17:09 - ✅ Batch #88: 9 emails processed: 2200 sent: 1288 batch_limit: 25
+2025-11-10 17:17:11 - ▶️ Starting batch #89
+2025-11-10 17:17:25 - ✅ Batch #89: 9 emails processed: 2225 sent: 1297 batch_limit: 25
+2025-11-10 17:17:27 - ▶️ Starting batch #90
+2025-11-10 17:17:42 - ✅ Batch #90: 8 emails processed: 2250 sent: 1305 batch_limit: 25
+2025-11-10 17:17:44 - ▶️ Starting batch #91
+2025-11-10 17:17:59 - ✅ Batch #91: 9 emails processed: 2275 sent: 1314 batch_limit: 25
+2025-11-10 17:18:01 - ▶️ Starting batch #92
+2025-11-10 17:18:16 - ✅ Batch #92: 6 emails processed: 2300 sent: 1320 batch_limit: 25
+2025-11-10 17:18:18 - ▶️ Starting batch #93
+2025-11-10 17:18:34 - ✅ Batch #93: 6 emails processed: 2325 sent: 1326 batch_limit: 25
+2025-11-10 17:18:36 - ▶️ Starting batch #94
+2025-11-10 17:18:52 - ✅ Batch #94: 10 emails processed: 2350 sent: 1336 batch_limit: 25
+2025-11-10 17:18:54 - ▶️ Starting batch #95
+2025-11-10 17:19:09 - ✅ Batch #95: 6 emails processed: 2375 sent: 1342 batch_limit: 25
+2025-11-10 17:19:11 - ▶️ Starting batch #96
+2025-11-10 17:19:25 - ✅ Batch #96: 6 emails processed: 2400 sent: 1348 batch_limit: 25
+2025-11-10 17:19:27 - ▶️ Starting batch #97
+2025-11-10 17:19:41 - ✅ Batch #97: 7 emails processed: 2425 sent: 1355 batch_limit: 25
+2025-11-10 17:19:43 - ▶️ Starting batch #98
+2025-11-10 17:19:58 - ✅ Batch #98: 9 emails processed: 2450 sent: 1364 batch_limit: 25
+2025-11-10 17:20:00 - ▶️ Starting batch #99
+2025-11-10 17:20:15 - ✅ Batch #99: 8 emails processed: 2475 sent: 1372 batch_limit: 25
+2025-11-10 17:20:17 - ▶️ Starting batch #100
+2025-11-10 17:20:32 - ✅ Batch #100: 6 emails processed: 2500 sent: 1378 batch_limit: 25
+2025-11-10 17:20:34 - ▶️ Starting batch #101
+2025-11-10 17:20:50 - ✅ Batch #101: 6 emails processed: 2525 sent: 1384 batch_limit: 25
+2025-11-10 17:20:52 - ▶️ Starting batch #102
+2025-11-10 17:21:07 - ✅ Batch #102: 7 emails processed: 2550 sent: 1391 batch_limit: 25
+2025-11-10 17:21:09 - ▶️ Starting batch #103
+2025-11-10 17:21:25 - ✅ Batch #103: 8 emails processed: 2575 sent: 1399 batch_limit: 25
+2025-11-10 17:21:27 - ▶️ Starting batch #104
+2025-11-10 17:21:43 - ✅ Batch #104: 6 emails processed: 2600 sent: 1405 batch_limit: 25
+2025-11-10 17:21:45 - ▶️ Starting batch #105
+2025-11-10 17:22:00 - ✅ Batch #105: 8 emails processed: 2625 sent: 1413 batch_limit: 25
+2025-11-10 17:22:02 - ▶️ Starting batch #106
+2025-11-10 17:22:19 - ✅ Batch #106: 8 emails processed: 2650 sent: 1421 batch_limit: 25
+2025-11-10 17:22:21 - ▶️ Starting batch #107
+2025-11-10 17:22:36 - ✅ Batch #107: 6 emails processed: 2675 sent: 1427 batch_limit: 25
+2025-11-10 17:22:38 - ▶️ Starting batch #108
+2025-11-10 17:22:53 - ✅ Batch #108: 5 emails processed: 2700 sent: 1432 batch_limit: 25
+2025-11-10 17:22:55 - ▶️ Starting batch #109
+2025-11-10 17:23:10 - ✅ Batch #109: 5 emails processed: 2725 sent: 1437 batch_limit: 25
+2025-11-10 17:23:12 - ▶️ Starting batch #110
+2025-11-10 17:23:27 - ✅ Batch #110: 6 emails processed: 2750 sent: 1443 batch_limit: 25
+2025-11-10 17:23:29 - ▶️ Starting batch #111
+2025-11-10 17:23:44 - ✅ Batch #111: 4 emails processed: 2775 sent: 1447 batch_limit: 25
+2025-11-10 17:23:46 - ▶️ Starting batch #112
+2025-11-10 17:24:02 - ✅ Batch #112: 6 emails processed: 2800 sent: 1453 batch_limit: 25
+2025-11-10 17:24:04 - ▶️ Starting batch #113
+2025-11-10 17:24:19 - ✅ Batch #113: 5 emails processed: 2825 sent: 1458 batch_limit: 25
+2025-11-10 17:24:21 - ▶️ Starting batch #114
+2025-11-10 17:24:37 - ✅ Batch #114: 5 emails processed: 2850 sent: 1463 batch_limit: 25
+2025-11-10 17:24:39 - ▶️ Starting batch #115
+2025-11-10 17:24:53 - ✅ Batch #115: 4 emails processed: 2875 sent: 1467 batch_limit: 25
+2025-11-10 17:24:55 - ▶️ Starting batch #116
+2025-11-10 17:25:10 - ✅ Batch #116: 4 emails processed: 2900 sent: 1471 batch_limit: 25
+2025-11-10 17:25:12 - ▶️ Starting batch #117
+2025-11-10 17:25:25 - ✅ Batch #117: 3 emails processed: 2925 sent: 1474 batch_limit: 25
+2025-11-10 17:25:27 - ▶️ Starting batch #118
+2025-11-10 17:25:41 - ✅ Batch #118: 4 emails processed: 2950 sent: 1478 batch_limit: 25
+2025-11-10 17:25:43 - ▶️ Starting batch #119
+2025-11-10 17:25:57 - ✅ Batch #119: 5 emails processed: 2975 sent: 1483 batch_limit: 25
+2025-11-10 17:25:59 - ▶️ Starting batch #120
+2025-11-10 17:26:13 - ✅ Batch #120: 5 emails processed: 3000 sent: 1488 batch_limit: 25
+2025-11-10 17:26:15 - ▶️ Starting batch #121
+2025-11-10 17:26:29 - ✅ Batch #121: 4 emails processed: 3025 sent: 1492 batch_limit: 25
+2025-11-10 17:26:31 - ▶️ Starting batch #122
+2025-11-10 17:26:45 - ✅ Batch #122: 3 emails processed: 3050 sent: 1495 batch_limit: 25
+2025-11-10 17:26:47 - ▶️ Starting batch #123
+2025-11-10 17:27:01 - ✅ Batch #123: 2 emails processed: 3075 sent: 1497 batch_limit: 25
+2025-11-10 17:27:03 - ▶️ Starting batch #124
+2025-11-10 17:27:17 - ✅ Batch #124: 3 emails processed: 3100 sent: 1500 batch_limit: 25
+2025-11-10 17:27:19 - ▶️ Starting batch #125
+2025-11-10 17:27:33 - ✅ Batch #125: 2 emails processed: 3125 sent: 1502 batch_limit: 25
+2025-11-10 17:27:35 - ▶️ Starting batch #126
+2025-11-10 17:27:48 - ✅ Batch #126: 2 emails processed: 3150 sent: 1504 batch_limit: 25
+2025-11-10 17:27:50 - ▶️ Starting batch #127
+2025-11-10 17:28:04 - ✅ Batch #127: 3 emails processed: 3175 sent: 1507 batch_limit: 25
+2025-11-10 17:28:06 - ▶️ Starting batch #128
+2025-11-10 17:28:21 - ✅ Batch #128: 3 emails processed: 3200 sent: 1510 batch_limit: 25
+2025-11-10 17:28:23 - ▶️ Starting batch #129
+2025-11-10 17:28:36 - ✅ Batch #129: 3 emails processed: 3225 sent: 1513 batch_limit: 25
+2025-11-10 17:28:38 - ▶️ Starting batch #130
+2025-11-10 17:28:52 - ✅ Batch #130: 2 emails processed: 3250 sent: 1515 batch_limit: 25
+2025-11-10 17:28:54 - ▶️ Starting batch #131
+2025-11-10 17:29:08 - ✅ Batch #131: 4 emails processed: 3275 sent: 1519 batch_limit: 25
+2025-11-10 17:29:10 - ▶️ Starting batch #132
+2025-11-10 17:29:24 - ✅ Batch #132: 2 emails processed: 3300 sent: 1521 batch_limit: 25
+2025-11-10 17:29:26 - ▶️ Starting batch #133
+2025-11-10 17:29:40 - ✅ Batch #133: 3 emails processed: 3325 sent: 1524 batch_limit: 25
+2025-11-10 17:29:42 - ▶️ Starting batch #134
+2025-11-10 17:29:56 - ✅ Batch #134: 2 emails processed: 3350 sent: 1526 batch_limit: 25
+2025-11-10 17:29:58 - ▶️ Starting batch #135
+2025-11-10 17:30:12 - ✅ Batch #135: 3 emails processed: 3375 sent: 1529 batch_limit: 25
+2025-11-10 17:30:14 - ▶️ Starting batch #136
+2025-11-10 17:30:28 - ✅ Batch #136: 2 emails processed: 3400 sent: 1531 batch_limit: 25
+2025-11-10 17:30:30 - ▶️ Starting batch #137
+2025-11-10 17:30:45 - ✅ Batch #137: 3 emails processed: 3425 sent: 1534 batch_limit: 25
+2025-11-10 17:30:47 - ▶️ Starting batch #138
+2025-11-10 17:31:01 - ✅ Batch #138: 2 emails processed: 3450 sent: 1536 batch_limit: 25
+2025-11-10 17:31:03 - ▶️ Starting batch #139
+2025-11-10 17:31:17 - ✅ Batch #139: 2 emails processed: 3475 sent: 1538 batch_limit: 25
+2025-11-10 17:31:19 - ▶️ Starting batch #140
+2025-11-10 17:31:33 - ✅ Batch #140: 2 emails processed: 3500 sent: 1540 batch_limit: 25
+2025-11-10 17:31:35 - ▶️ Starting batch #141
+2025-11-10 17:31:49 - ✅ Batch #141: 2 emails processed: 3525 sent: 1542 batch_limit: 25
+2025-11-10 17:31:51 - ▶️ Starting batch #142
+2025-11-10 17:32:05 - ✅ Batch #142: 2 emails processed: 3550 sent: 1544 batch_limit: 25
+2025-11-10 17:32:07 - ▶️ Starting batch #143
+2025-11-10 17:32:21 - ✅ Batch #143: 1 emails processed: 3575 sent: 1545 batch_limit: 25
+2025-11-10 17:32:23 - ▶️ Starting batch #144
+2025-11-10 17:32:36 - ✅ Batch #144: 1 emails processed: 3600 sent: 1546 batch_limit: 25
+2025-11-10 17:32:38 - ▶️ Starting batch #145
+2025-11-10 17:32:52 - ✅ Batch #145: 1 emails processed: 3625 sent: 1547 batch_limit: 25
+2025-11-10 17:32:54 - ▶️ Starting batch #146
+2025-11-10 17:33:08 - ✅ Batch #146: 1 emails processed: 3650 sent: 1548 batch_limit: 25
+2025-11-10 17:33:10 - ▶️ Starting batch #147
+2025-11-10 17:33:23 - ✅ Batch #147: 1 emails processed: 3675 sent: 1549 batch_limit: 25
+2025-11-10 17:33:25 - ▶️ Starting batch #148
+2025-11-10 17:33:39 - ✅ Batch #148: 1 emails processed: 3700 sent: 1550 batch_limit: 25
+2025-11-10 17:33:41 - ▶️ Starting batch #149
+2025-11-10 17:33:55 - ✅ Batch #149: 1 emails processed: 3725 sent: 1551 batch_limit: 25
+2025-11-10 17:33:57 - ▶️ Starting batch #150
+2025-11-10 17:34:11 - ✅ Batch #150: 2 emails processed: 3750 sent: 1553 batch_limit: 25
+2025-11-10 17:34:13 - ▶️ Starting batch #151
+2025-11-10 17:34:27 - ✅ Batch #151: 2 emails processed: 3775 sent: 1555 batch_limit: 25
+2025-11-10 17:34:29 - ▶️ Starting batch #152
+2025-11-10 17:34:42 - ✅ Batch #152: 1 emails processed: 3800 sent: 1556 batch_limit: 25
+2025-11-10 17:34:44 - ▶️ Starting batch #153
+2025-11-10 17:34:58 - ✅ Batch #153: 1 emails processed: 3825 sent: 1557 batch_limit: 25
+2025-11-10 17:35:00 - ▶️ Starting batch #154
+2025-11-10 17:35:13 - ✅ Batch #154: 1 emails processed: 3850 sent: 1558 batch_limit: 25
+2025-11-10 17:35:15 - ▶️ Starting batch #155
+2025-11-10 17:35:28 - ✅ Batch #155: 1 emails processed: 3875 sent: 1559 batch_limit: 25
+2025-11-10 17:35:30 - ▶️ Starting batch #156
+2025-11-10 17:35:44 - ✅ Batch #156: 1 emails processed: 3900 sent: 1560 batch_limit: 25
+2025-11-10 17:35:46 - ▶️ Starting batch #157
+2025-11-10 17:36:00 - ✅ Batch #157: 2 emails processed: 3925 sent: 1562 batch_limit: 25
+2025-11-10 17:36:02 - ▶️ Starting batch #158
+2025-11-10 17:36:15 - ✅ Batch #158: 1 emails processed: 3950 sent: 1563 batch_limit: 25
+2025-11-10 17:36:17 - ▶️ Starting batch #159
+2025-11-10 17:36:31 - ✅ Batch #159: 1 emails processed: 3975 sent: 1564 batch_limit: 25
+2025-11-10 17:36:33 - ▶️ Starting batch #160
+2025-11-10 17:36:47 - ✅ Batch #160: 1 emails processed: 4000 sent: 1565 batch_limit: 25
+2025-11-10 17:36:49 - ▶️ Starting batch #161
+2025-11-10 17:37:02 - ✅ Batch #161: 1 emails processed: 4025 sent: 1566 batch_limit: 25
+2025-11-10 17:37:04 - ▶️ Starting batch #162
+2025-11-10 17:37:18 - ✅ Batch #162: 1 emails processed: 4050 sent: 1567 batch_limit: 25
+2025-11-10 17:37:20 - ▶️ Starting batch #163
+2025-11-10 17:37:33 - ✅ Batch #163: 1 emails processed: 4075 sent: 1568 batch_limit: 25
+2025-11-10 17:37:35 - ▶️ Starting batch #164
+2025-11-10 17:37:49 - ✅ Batch #164: 1 emails processed: 4100 sent: 1569 batch_limit: 25
+2025-11-10 17:37:51 - ▶️ Starting batch #165
+2025-11-10 17:38:04 - ✅ Batch #165: 1 emails processed: 4125 sent: 1570 batch_limit: 25
+2025-11-10 17:38:06 - ▶️ Starting batch #166
+2025-11-10 17:38:19 - ✅ Batch #166: 1 emails processed: 4150 sent: 1571 batch_limit: 25
+2025-11-10 17:38:21 - ▶️ Starting batch #167
+2025-11-10 17:38:35 - ✅ Batch #167: 1 emails processed: 4175 sent: 1572 batch_limit: 25
+2025-11-10 17:38:37 - ▶️ Starting batch #168
+2025-11-10 17:38:50 - ✅ Batch #168: 1 emails processed: 4200 sent: 1573 batch_limit: 25
+2025-11-10 17:38:52 - ▶️ Starting batch #169
+2025-11-10 17:39:06 - ✅ Batch #169: 1 emails processed: 4225 sent: 1574 batch_limit: 25
+2025-11-10 17:39:08 - ▶️ Starting batch #170
+2025-11-10 17:39:22 - ✅ Batch #170: 1 emails processed: 4250 sent: 1575 batch_limit: 25
+2025-11-10 17:39:24 - ▶️ Starting batch #171
+2025-11-10 17:39:37 - ✅ Batch #171: 1 emails processed: 4275 sent: 1576 batch_limit: 25
+2025-11-10 17:39:39 - ▶️ Starting batch #172
+2025-11-10 17:39:53 - ✅ Batch #172: 2 emails processed: 4300 sent: 1578 batch_limit: 25
+2025-11-10 17:39:55 - ▶️ Starting batch #173
+2025-11-10 17:40:09 - ✅ Batch #173: 1 emails processed: 4325 sent: 1579 batch_limit: 25
+2025-11-10 17:40:11 - ▶️ Starting batch #174
+2025-11-10 17:40:24 - ✅ Batch #174: 1 emails processed: 4350 sent: 1580 batch_limit: 25
+2025-11-10 17:40:26 - ▶️ Starting batch #175
+2025-11-10 17:40:40 - ✅ Batch #175: 1 emails processed: 4375 sent: 1581 batch_limit: 25
+2025-11-10 17:40:42 - ▶️ Starting batch #176

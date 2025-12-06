@@ -1,0 +1,13 @@
+2025-11-13 10:32:04 - Current task: do_start
+2025-11-13 10:32:04 - Current task: do_quote
+2025-11-13 10:32:06 - 3 Quotes Added
+2025-11-13 10:32:06 - do_quote returned: True
+2025-11-13 10:32:06 - Current task: do_email
+2025-11-13 10:32:07 - ▶️ Starting batch #1
+2025-11-13 10:32:10 - ✅ Batch #1: 1 emails processed: 1 sent: 1 batch_limit: 25
+2025-11-13 10:32:12 - ▶️ Starting batch #2
+2025-11-13 10:32:14 - ✅ Batch #2: 0 emails processed: 1 sent: 1 batch_limit: 25
+2025-11-13 10:32:14 - 🟢 All emails processed.
+2025-11-13 10:32:14 - 1 Emails Sent (debug=False)
+2025-11-13 10:32:14 - do_email returned: True
+2025-11-13 10:32:14 - do_start returned: True

@@ -1,0 +1,12 @@
+baths,beds,city_state,created_at,details_url,lister_id,listing_type,mls_number,price,property_address,sq_ft,status,zipcode
+2,3,mililani-hi,"Thu, 01 May 2025 00:00:00 GMT",https://www.homes.com/property/95-156-waikalani-dr-mililani-hi/69w20tpd20htd/,149,house,202411106,980000,"95-156 Waikalani Dr, Mililani, HI",2061,emailed,96789
+1,2,mililani-hi,"Wed, 18 Jun 2025 15:51:44 GMT",https://www.homes.com/property/95-2047-waikalani-place-mililani-hi-unit-d305/kpg89wm2j2z4e/,181,condo,202417926,410000,"95-2047 Waikalani Place Unit D305, Mililani, HI",799,emailed,96789
+2,3,mililani-hi,"Wed, 18 Jun 2025 15:52:16 GMT",https://www.homes.com/property/95-984-ukuwai-st-mililani-hi-unit-707/qw6664bw6sbqy/,226,condo,202423531,639000,"95-984 Ukuwai St Unit 707, Mililani, HI",923,emailed,96789
+2,2,mililani-hi,"Wed, 18 Jun 2025 15:52:02 GMT",https://www.homes.com/property/95-510-wikao-st-mililani-hi-unit-f201/wbc8rtcg1h5ge/,209,condo,202423675,525000,"95-510 Wikao St Unit F201, Mililani, HI",782,emailed,96789
+2,3,mililani-hi,"Wed, 18 Jun 2025 15:51:18 GMT",https://www.homes.com/property/95-1044-meapa-st-mililani-hi/trw40d3cjevcg/,139,house,202426891,1348000,"95-1044 Meapa St, Mililani, HI",1820,emailed,96789
+1,1,mililani-hi,"Wed, 18 Jun 2025 15:51:00 GMT",https://www.homes.com/property/95-009-waikalani-dr-mililani-hi-unit-a303/pgttm4tw21h0b/,113,condo,202426974,290000,"95-009 Waikalani Dr Unit A303, Mililani, HI",607,emailed,96789
+1,1,mililani-hi,"Wed, 18 Jun 2025 15:51:20 GMT",https://www.homes.com/property/95-1050-makaikai-st-mililani-hi-unit-11/yx0nv4shb6834/,143,condo,202427017,370000,"95-1050 Makaikai St Unit 11, Mililani, HI",529,emailed,96789
+1,2,mililani-hi,"Wed, 18 Jun 2025 15:51:41 GMT",https://www.homes.com/property/95-2031-waikalani-place-mililani-hi-unit-d906/m2hwnkltr34k0/,169,condo,202428329,460000,"95-2031 Waikalani Place Unit D906, Mililani, HI",896,emailed,96789
+0,0,mililani-hi,"Wed, 18 Jun 2025 15:51:33 GMT",https://www.homes.com/property/95-140-waikalani-dr-mililani-hi/m0zbkxf7n7297/,164,condo,202428452,788000,"95-140 Waikalani Dr, Mililani, HI",0,emailed,96789
+2,4,mililani-hi,"Wed, 18 Jun 2025 15:50:41 GMT",https://www.homes.com/property/94-15-kaweo-place-mililani-hi/mk4n1l06m91hg/,82,house,202501191,1275000,"94-15 Kaweo Place, Mililani, HI",2039,emailed,96789
+1,1,mililani-hi,"Wed, 18 Jun 2025 15:51:04 GMT",https://www.homes.com/property/95-020-waihonu-st-mililani-hi-unit-c906/8nfzccrxef1w4/,120,condo,202501250,369995,"95-020 Waihonu St Unit C906, Mililani, HI",607,emailed,96789

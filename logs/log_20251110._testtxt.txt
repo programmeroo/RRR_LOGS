@@ -1,0 +1,34 @@
+2025-11-10 18:20:17 - Current task: do_start
+2025-11-10 18:20:17 - Current task: do_dscr_email
+2025-11-10 18:20:17 - do_dscr_email debug True batch_size 25
+2025-11-10 18:20:17 - ▶️ Starting batch #1
+2025-11-10 18:20:19 - ✅ Batch #1: 1 emails processed: 25 sent: 1 batch_limit: 25
+2025-11-10 18:20:21 - ▶️ Starting batch #2
+2025-11-10 18:20:22 - ✅ Batch #2: 2 emails processed: 50 sent: 3 batch_limit: 25
+2025-11-10 18:20:24 - ▶️ Starting batch #3
+2025-11-10 18:20:25 - ✅ Batch #3: 1 emails processed: 75 sent: 4 batch_limit: 25
+2025-11-10 18:20:27 - ▶️ Starting batch #4
+2025-11-10 18:27:23 - Current task: do_start
+2025-11-10 18:27:23 - Current task: do_dscr_email
+2025-11-10 18:27:23 - do_dscr_email debug True batch_size 25
+2025-11-10 18:27:23 - ▶️ Starting batch #1
+2025-11-10 18:27:24 - ✅ Batch #1: 1 emails processed: 25 sent: 1 batch_limit: 25
+2025-11-10 18:27:26 - ▶️ Starting batch #2
+2025-11-10 18:29:34 - Current task: do_start
+2025-11-10 18:29:34 - Current task: do_dscr_email
+2025-11-10 18:29:34 - do_dscr_email debug True batch_size 25
+2025-11-10 18:29:34 - ▶️ Starting batch #1
+2025-11-10 18:29:36 - ✅ Batch #1: 1 emails processed: 25 sent: 1 batch_limit: 25
+2025-11-10 18:29:38 - ▶️ Starting batch #2
+2025-11-10 18:41:59 - Current task: do_start
+2025-11-10 18:41:59 - Current task: do_dscr_email
+2025-11-10 18:41:59 - do_dscr_email debug True batch_size 25
+2025-11-10 18:41:59 - ▶️ Starting batch #1
+2025-11-10 18:42:01 - ✅ Batch #1: 1 emails processed: 25 sent: 1 batch_limit: 25
+2025-11-10 18:42:03 - ▶️ Starting batch #2
+2025-11-10 18:43:48 - Current task: do_start
+2025-11-10 18:43:48 - Current task: do_dscr_email
+2025-11-10 18:43:48 - do_dscr_email debug True batch_size 25
+2025-11-10 18:43:48 - ▶️ Starting batch #1
+2025-11-10 18:43:50 - ✅ Batch #1: 2 emails processed: 25 sent: 2 batch_limit: 25
+2025-11-10 18:43:52 - ▶️ Starting batch #2
